@@ -1,0 +1,23 @@
+[project]
+name = "aegis"
+version = "0.1.0"
+description = "PROJECT AEGIS — Autonomous Intelligence Agency"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.9.0",
+    "langgraph>=0.2.0",
+    "langchain-core>=0.3.0",
+    "cryptography>=43.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6.0",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
